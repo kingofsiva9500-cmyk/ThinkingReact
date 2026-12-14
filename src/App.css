@@ -1,0 +1,45 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.hol-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 5%;
+}
+.top-container{
+    width: 50vw;
+}
+.input{
+    display: block;
+    margin:0 33% ;
+    width: 15vw;
+    padding: 7px;
+    text-align: center;
+    outline: none;
+}
+.top-bottom{
+    display: flex;
+    gap: 2%;
+    align-items: center;
+    justify-content: center;
+    width: 50vw;
+}
+.bottom-container{
+    width: 15vw;
+}
+.fg{
+    display: flex;
+    justify-content: space-between;
+   
+}
+.red{
+    color: red;
+}
+.name{
+   
+   text-align: center;
+}
