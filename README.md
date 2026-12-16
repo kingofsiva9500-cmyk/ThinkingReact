@@ -1,16 +1,28 @@
-# React + Vite
+# ⚛️ ThinkingReact
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React web application built with **Vite** to practice breaking UIs into reusable components, managing state, and structuring clean frontend code.
 
-Currently, two official plugins are available:
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- 🧩 **Component-Driven UI:** Built with modular React components inside `src/`.
+- ⚡ **Fast Dev Server & HMR:** Powered by [Vite](https://vite.dev/) for instant updates during development.
+- 🎨 **Styled with CSS:** Clean layout and styling using JavaScript (75.9%), CSS (15.4%), and HTML (8.7%).
+- 🧹 **Code Quality:** Configured with ESLint for consistent formatting and linting.
 
-## React Compiler
+## 🛠️ Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Library:** React
+- **Build Tool:** Vite
+- **Languages:** JavaScript, CSS3, HTML5
+- **Linting:** ESLint
 
-## Expanding the ESLint configuration
+## 📁 Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```text
+ThinkingReact/
+├── public/             # Static public assets
+├── src/                # React components, styles, and app logic
+├── index.html          # Root HTML entry point
+├── package.json        # Project dependencies and scripts
+├── vite.config.js      # Vite configuration
+└── eslint.config.js    # ESLint rules
